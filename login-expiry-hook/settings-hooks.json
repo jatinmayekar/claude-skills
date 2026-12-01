@@ -1,0 +1,10 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {"hooks": [{"type": "command", "command": "python3 ~/.claude/hooks/login_expiry_check.py 2>/dev/null || true", "timeout": 5}]}
+    ],
+    "UserPromptSubmit": [
+      {"hooks": [{"type": "command", "command": "python3 ~/.claude/hooks/login_expiry_check.py 2>/dev/null || true", "timeout": 5}]}
+    ]
+  }
+}
